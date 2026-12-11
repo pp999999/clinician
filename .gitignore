@@ -1,0 +1,20 @@
+# Secrets - never commit these
+.env
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Never commit real patient data
+real_data/
+*.phi.json
